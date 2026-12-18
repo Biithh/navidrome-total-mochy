@@ -1,0 +1,22 @@
+{
+  "packId": "com.navidrometotal.pack",
+  "name": "Navidrome Total",
+  "version": "1.1.0",
+  "versionCode": 4,
+  "description": "Full Navidrome / OpenSubsonic catalog for Mochy: open albums and pick any song, open artists with their discography and top songs, search, home shelves, genres, playlists, starred songs, radio, synced lyrics and lossless streaming.",
+  "author": "Biithh",
+  "moduleApiVersion": 4,
+  "providers": [
+    {
+      "id": "navidrometotal",
+      "name": "Navidrome Total",
+      "displayName": "Navidrome Total",
+      "description": "Your Navidrome server as Mochy's catalog: album pages with every track, artist pages, search, home, genres, playlists, radio and lyrics",
+      "entryClass": "com.navidrometotal.module.NavidromeTotalModule",
+      "capabilities": ["catalog", "audio", "search", "home", "artist", "album", "playlist", "radio", "lyrics", "account_sync"],
+      "defaultPriority": 60,
+      "requiresAccount": true,
+      "enabledByDefault": true
+    }
+  ]
+}
